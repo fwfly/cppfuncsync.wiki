@@ -3,6 +3,7 @@ cppfuncsync is a simple too to sync your .h and .cpp file.
 it didn't handle complex cpp structure and files, but it still works in simple structure.
 
 To do:
+
 1. Configure file Mechanism
    Read configure file to handle serious of cpp and h file sync.
 2. multiple class in a file
