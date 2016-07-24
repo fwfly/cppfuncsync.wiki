@@ -5,7 +5,8 @@ it didn't handle complex cpp structure and files, but it still works in simple s
 
 To do:
 
-1. Configure file Mechanism:Read configure file to handle serious of cpp and h file sync.
+1. Configure file Mechanism:
+   Read configure file to handle serious of cpp and h file sync.
 2. multiple class in a file: 
    Basically, I assume there is one class in one file.
    If there are multiple classes in file, it will miss class or function
