@@ -1,5 +1,6 @@
 # Welcome to the cppfuncsync project.
-cppfuncsync is a simple too to sync your .h and .cpp file.
+cppfuncsync is a simple tool to sync your .h and .cpp file.
+
 it didn't handle complex cpp structure and files, but it still works in simple structure.
 
 To do:
